@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.idea/
+
+tokenizer.json
+tokenizer_config.json
+training_args.bin
